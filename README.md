@@ -84,6 +84,10 @@ reached for automatically by the agent when the work fits; they hold reusable kn
 - **[mermaid](skills/mermaid/SKILL.md)** — Layout rules for readable Mermaid diagrams in a
   narrow preview pane: choosing the diagram type and direction, subgraph `direction` and
   `~~~` placement, label wrapping, and syntax pitfalls.
+- **[split-long-note](skills/split-long-note/SKILL.md)** — Splits a note that has grown too
+  long (about 300 lines, or several finished phases in one plan note) into an overview note
+  and one note per phase or topic. The detail moves as is; the overview keeps the goal, the
+  decisions, and a checklist that links to each part.
 
 ## Contributing
 
