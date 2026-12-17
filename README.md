@@ -76,6 +76,14 @@ reached for automatically by the agent when the work fits; they hold reusable kn
   > Read [Support XXX](inkdrop://note/xxxxxx) and fill out the template
   ```
 
+- **[cleanup](skills/cleanup/SKILL.md)** `[note-link]` — Cleans up a note in place. Keeps
+  every section, decision, and open item; cuts redundant wording and the history of temporary
+  changes, so the note states only what is true now. For example:
+
+  ```
+  > /cleanup inkdrop://note/xxxxxx
+  ```
+
 ### Model-invoked
 
 - **[note-taking](skills/note-taking/SKILL.md)** — The Markdown reference for Inkdrop note
